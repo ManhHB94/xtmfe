@@ -1,0 +1,4 @@
+v 0.0.1
+d Package index for xtmfe
+d Updated: 28 Nov 2026
+p xtmfe
