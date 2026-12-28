@@ -1,0 +1,7 @@
+v 0.0.1
+d xtmfe — performs GMM estimation in fixed-T dynamic panel data models with multifactor errors
+d Author: Manh Hoang-Ba
+d Version: 0.0.1 28 Nov 2026
+f xtmfe.ado
+f xtmfe.sthlp
+f lxtmfe.mlib
