@@ -47,6 +47,12 @@ Six GMM estimators reviewed by Juodis and Sarafidis (2018) are available:
 {pstd}
 The number of factors is fixed with {opt nfactors()} or selected from the data with {opt lmax()}.
 
+{pstd}The latest version of {cmd:xtmfe} can be found at the following link: {browse "https://github.com/ManhHB94/":https://github.com/ManhHB94/}{p_end}
+
+{pstd}To install or update the {cmd:xtmfe} package to the latest version, run either of the following commands:{p_end}
+{phang2}. {stata `"ssc install xtmfe, replace"'}{p_end}
+{phang2}. {stata `"ado update  xtmfe, update"'}{p_end}
+{phang2}. {stata `"net install xtmfe, from("https://manhhb94.github.io/xtmfe/") replace"'}{p_end}
 
 {marker options}{...}
 {title:Options}
